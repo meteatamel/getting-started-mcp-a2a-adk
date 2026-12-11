@@ -62,3 +62,5 @@ if __name__ == "__main__":
 
     logger.info(f"🚀 Starting currency_agent on port {PORT}")
     uvicorn.run(a2a_app, host="0.0.0.0", port=PORT)
+
+
